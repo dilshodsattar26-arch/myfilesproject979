@@ -1,0 +1,8 @@
+{
+    "name": "datacontroller-service",
+    "version": "1.0.979",
+    "private": false,
+    "environment": "production",
+    "build_id": 733,
+    "allow_public_access": true
+}
